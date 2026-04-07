@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: tool-calling-agent
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: NVIDIA_API_KEY
+        sync: false
